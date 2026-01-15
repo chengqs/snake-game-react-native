@@ -1,0 +1,14 @@
+{
+	"servers": {
+		"git": {
+			"command": "podmand",
+			"args": [
+				"run",
+				"-i",
+				"--rm",
+				"mcp/git"
+			]
+		}
+	},
+	"inputs": []
+}
